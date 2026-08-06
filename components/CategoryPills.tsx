@@ -20,7 +20,7 @@ export default function CategoryPills({ categories, onSelect }: Props) {
       <button
         onClick={() => handleClick(null)}
         className={`whitespace-nowrap rounded-full border px-4 py-1.5 text-sm ${
-          active === null ? "bg-white text-black" : "border-white/20 text-white/70"
+          active === null ? "bg-[var(--color-primary)] text-white" : "border-slate-200 text-slate-500"
         }`}
       >
         Tout
@@ -30,7 +30,7 @@ export default function CategoryPills({ categories, onSelect }: Props) {
           key={cat}
           onClick={() => handleClick(cat)}
           className={`whitespace-nowrap rounded-full border px-4 py-1.5 text-sm ${
-            active === cat ? "bg-white text-black" : "border-white/20 text-white/70"
+            active === cat ? "bg-[var(--color-primary)] text-white" : "border-slate-200 text-slate-500"
           }`}
         >
           {cat}

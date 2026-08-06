@@ -13,18 +13,29 @@ export default function ProductCard({ product }: { product: Product }) {
     <motion.div
       whileHover={{ y: -4 }}
       transition={{ duration: 0.2 }}
-      className="overflow-hidden rounded-2xl border border-white/10 bg-white/5"
+      className="flex flex-col overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-sm"
     >
-      <div className="relative aspect-square w-full">
+      <div className="relative h-56 w-full overflow-hidden">
         <Image src={product.image} alt={product.name} fill className="object-cover" />
       </div>
-      <div className="p-4">
-        <p className="text-xs uppercase tracking-wide text-white/50">{product.category}</p>
-        <h3 className="mt-1 font-semibold">{product.name}</h3>
-        <p className="mt-1 text-white/70">{formatPrice(product.price)} CFA</p>
+      <div className="flex flex-col justify-start gap-2 p-3">
+        <div className="space-y-2">
+          <p className="text-xs uppercase tracking-wide text-slate-500">{product.category}</p>
+          <h3 className="text-base font-semibold text-slate-900">{product.name}</h3>
+          <div className="space-y-1">
+            {product.originalPrice ? (
+              <>
+                <p className="text-sm text-slate-500 line-through">{formatPrice(product.originalPrice)}</p>
+                <p className="text-lg font-semibold text-slate-900">{formatPrice(product.price)}</p>
+              </>
+            ) : (
+              <p className="text-lg font-semibold text-slate-900">{formatPrice(product.price)}</p>
+            )}
+          </div>
+        </div>
         <button
           onClick={() => addToCart(product)}
-          className="mt-3 w-full rounded-full border border-white/20 py-2 text-sm font-medium hover:bg-white/10"
+          className="mt-2 w-full rounded-full bg-pink-500 py-3 text-sm font-semibold text-white shadow-sm transition hover:bg-pink-600"
         >
           Ajouter au panier
         </button>

@@ -28,20 +28,20 @@ Pouvez vous confirmer la disponibilite ?`;
       {open && (
         <div className="fixed inset-0 z-40 flex items-end bg-black/60" onClick={() => setOpen(false)}>
           <div
-            className="w-full rounded-t-2xl bg-[#0f0f10] p-6"
+            className="w-full rounded-t-2xl bg-slate-950 p-6"
             onClick={(e) => e.stopPropagation()}
           >
-            <h2 className="mb-4 font-semibold">Votre panier</h2>
+            <h2 className="mb-4 text-lg font-semibold text-white">Votre panier</h2>
             {items.map((item) => (
-              <div key={item.id} className="mb-3 flex items-center justify-between">
+              <div key={item.id} className="mb-3 flex items-center justify-between text-slate-200">
                 <div>
                   <p className="text-sm">{item.name}</p>
-                  <p className="text-xs text-white/50">{item.price} CFA</p>
+                  <p className="text-xs text-slate-400">{item.price} CFA</p>
                 </div>
                 <div className="flex items-center gap-3">
-                  <button onClick={() => updateQuantity(item.id, item.quantity - 1)}>−</button>
+                  <button className="rounded-full bg-slate-800 px-2 py-1 text-white" onClick={() => updateQuantity(item.id, item.quantity - 1)}>−</button>
                   <span>{item.quantity}</span>
-                  <button onClick={() => updateQuantity(item.id, item.quantity + 1)}>+</button>
+                  <button className="rounded-full bg-slate-800 px-2 py-1 text-white" onClick={() => updateQuantity(item.id, item.quantity + 1)}>+</button>
                   <button onClick={() => removeFromCart(item.id)} className="text-red-400">✕</button>
                 </div>
               </div>
@@ -50,10 +50,9 @@ Pouvez vous confirmer la disponibilite ?`;
               href={whatsappLink}
               target="_blank"
               rel="noopener noreferrer"
-              className="mt-4 block w-full rounded-full py-3 text-center font-medium"
-              style={{ backgroundColor: "var(--color-whatsapp)" }}
+              className="mt-4 block w-full rounded-full bg-gradient-to-r from-[var(--color-primary)] to-[var(--color-accent)] py-3 text-center text-sm font-semibold text-white shadow-lg transition hover:opacity-95"
             >
-              Commander via WhatsApp — {totalPrice} CFA
+              Commander via WhatsApp : {formatPrice(totalPrice)}
             </a>
           </div>
         </div>
@@ -61,8 +60,7 @@ Pouvez vous confirmer la disponibilite ?`;
 
       <button
         onClick={() => setOpen(true)}
-        className="fixed bottom-4 left-1/2 z-30 -translate-x-1/2 rounded-full px-6 py-3 text-sm font-medium shadow-lg"
-        style={{ backgroundColor: "var(--color-whatsapp)" }}
+        className="fixed bottom-4 left-1/2 z-30 -translate-x-1/2 rounded-full bg-gradient-to-r from-[var(--color-primary)] to-[var(--color-accent)] px-6 py-3 text-sm font-medium text-white shadow-lg transition hover:opacity-95"
       >
         {totalItems} article{totalItems > 1 ? "s" : ""} · {totalPrice} CFA
       </button>

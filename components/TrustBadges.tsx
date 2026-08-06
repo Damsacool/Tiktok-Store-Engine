@@ -6,10 +6,10 @@ export default function TrustBadges() {
   ];
 
   return (
-    <div className="flex flex-wrap justify-center gap-4 px-6 py-4 text-sm text-white/70">
+    <div className="flex flex-wrap justify-center gap-4 px-6 py-4 text-sm text-slate-600">
       {badges.map((badge) => (
         <span key={badge} className="flex items-center gap-1">
-          <span style={{ color: "var(--color-whatsapp)" }}>✓</span> {badge}
+          <span style={{ color: "var(--color-primary)" }}>✓</span> {badge}
         </span>
       ))}
     </div>

@@ -1,12 +1,13 @@
 import { Business } from "@/types";
 
 export const business: Business = {
-  name: "Demo Store",
-  logo: "/images/logo.png",
-  whatsapp: "2250000000000",
-  primaryColor: "#000000",
-  secondaryColor: "#ffffff",
-  heroTitle: "Bienvenue dans notre boutique",
-  heroSubtitle: "Découvrez nos produits, commandez facilement",
-  location: "Abidjan, Côte d'Ivoire" 
+  name: "MonToteàMoi",
+  logo: "/images/mtm-logo.png",
+  whatsapp: "2250171827770",
+  primaryColor: "#E63888",
+  secondaryColor: "#F79C2E",
+  heroTitle: "Vos sacs fourre-tout chics, livres partout",
+  heroSubtitle: "Commandez facilement sur WhatsApp",
+  location: "Cote d'Ivoire",
+  tiktok: "@mtm_sacs",
 };

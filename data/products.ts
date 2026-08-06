@@ -1,12 +1,13 @@
 import { Product } from "@/types";
 
 export const products: Product[] = [
-  { id: 1, name: "Robe wax imprimée", price: 15000, image: "https://placehold.co/600x600.png", category: "Mode" },
-  { id: 2, name: "Ensemble deux pièces", price: 20000, image: "https://placehold.co/600x600.png", category: "Mode" },
-  { id: 3, name: "Sandales en cuir", price: 12000, image: "https://placehold.co/600x600.png", category: "Chaussures" },
-  { id: 4, name: "Baskets tendance", price: 18000, image: "https://placehold.co/600x600.png", category: "Chaussures" },
-  { id: 5, name: "Parfum homme 100ml", price: 8000, image: "https://placehold.co/600x600.png", category: "Parfum" },
-  { id: 6, name: "Parfum femme 50ml", price: 7000, image: "https://placehold.co/600x600.png", category: "Parfum" },
-  { id: 7, name: "Mèches brésiliennes", price: 25000, image: "https://placehold.co/600x600.png", category: "Cheveux" },
-  { id: 8, name: "Perruque bouclée", price: 30000, image: "https://placehold.co/600x600.png", category: "Cheveux" },
+  { id: 1, name: "Tote Bag Cerise", price: 10000, image: "/products/1 (2).jpeg", category: "Tote Bags" },
+  { id: 2, name: "Tote Bag Crocs/ Élastique / Eva", price: 4000, image: "/products/2 (2).jpeg", category: "Tote Bags" },
+  { id: 3, name: "Tote Bag Monogramme", price: 3500, image: "/products/3 (2).jpeg", category: "Tote Bags" },
+  { id: 4, name: "Tote Bag Croco Noir", price: 4000, image: "/products/4 (2).jpeg", category: "Tote Bags" },
+  { id: 5, name: "Tote Bag Beige Classique", price: 3500, originalPrice: 4500, image: "/products/5 (2).jpeg", category: "Tote Bags" },
+  { id: 6, name: "Tote Bag Imprimé Bleu", price: 3500, image: "/products/7 (2).jpeg", category: "Tote Bags" },
+  { id: 7, name: "Tote Bag Rose Motif", price: 10000, image: "/products/8.jpeg", category: "Tote Bags" },
+  { id: 8, name: "Tote Bag Style Pliage Rouge", price: 7000, originalPrice: 9000, image: "/products/9.jpeg", category: "Tote Bags" },
+  { id: 9, name: "Tote Bag Motif Africain", price: 2500, originalPrice: 4500, image: "/products/10.jpeg", category: "Tote Bags" }
 ];
