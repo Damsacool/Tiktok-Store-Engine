@@ -24,7 +24,7 @@ export default function Home() {
       <Hero />
       <TrustBadges />
       <CategoryPills categories={categories} onSelect={setActiveCategory} />
-      <section className="grid grid-cols-2 gap-4 px-6 pb-16 md:grid-cols-3 lg:grid-cols-4">
+      <section id="collection" className="grid grid-cols-2 gap-4 px-6 pb-16 md:grid-cols-3 lg:grid-cols-4">
         {filtered.map((product) => (
           <ProductCard key={product.id} product={product} />
         ))}

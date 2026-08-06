@@ -6,8 +6,8 @@ export const business: Business = {
   whatsapp: "2250171827770",
   primaryColor: "#E63888",
   secondaryColor: "#F79C2E",
-  heroTitle: "Vos sacs fourre-tout chics, livres partout",
-  heroSubtitle: "Commandez facilement sur WhatsApp",
-  location: "Cote d'Ivoire",
+  heroTitle: "Découvrez notre collection de sacs.",
+  heroSubtitle: "Des sacs élégants pour toutes les occasions.",
+  location: "Côte d'Ivoire",
   tiktok: "@mtm_sacs",
 };

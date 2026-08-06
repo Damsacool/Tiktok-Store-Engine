@@ -15,12 +15,10 @@ export default function Navbar() {
         </div>
       </Link>
       <a
-        href={`https://wa.me/${business.whatsapp}`}
-        target="_blank"
-        rel="noopener noreferrer"
+        href={`#collection`}
         className="rounded-full bg-[var(--color-primary)] px-4 py-2 text-sm font-semibold text-white shadow-sm transition hover:opacity-95"
       >
-        Commander sur WhatsApp
+        Voir la collection
       </a>
     </nav>
   );
