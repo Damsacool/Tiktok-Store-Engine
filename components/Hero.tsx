@@ -15,7 +15,7 @@ const shouldReduceMotion = useReducedMotion();
           transition={{ repeat: Infinity, duration: 20, ease: "linear" }}
         >
           {[...products, ...products].map((p, i) => (
-            <span key={i} className="mx-6 text-sm text-slate-500">
+            <span key={`${p.id}-${i}`} className="mx-6 text-sm text-slate-500">
               {p.name} · {p.price} CFA
             </span>
           ))}

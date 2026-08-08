@@ -6,8 +6,8 @@ export const business: Business = {
   whatsapp: "2250712999914",
   primaryColor: "#C9A227",
   secondaryColor: "#141414",
-  heroTitle: "Trouve ton sac, complète ton look",
-  heroSubtitle: "Nouveauté chaque semaine, commande facilement",
+  heroTitle: "Ton sac élégant, livré partout en Côte d'Ivoire",
+  heroSubtitle: "Découvre la collection Oure et commande facilement via WhatsApp",
   location: "Côte d'Ivoire",
   tiktok: "@livoirienne.oure",
 };

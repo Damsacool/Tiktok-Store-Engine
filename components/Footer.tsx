@@ -6,7 +6,7 @@ export default function Footer() {
       <p className="font-medium text-slate-900">{business.name}</p>
       <div className="mt-3 flex flex-col items-center gap-1 text-slate-600">
         <p>Localisation : {business.location}</p>
-        <p className="font-semibold">Livraison partout en {business.location}</p>
+        <p className="font-semibold">Livraison rapide dans toute la {business.location}</p>
         <p>
           WhatsApp :{' '}
           <a
