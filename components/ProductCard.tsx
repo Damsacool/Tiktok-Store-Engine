@@ -35,7 +35,7 @@ export default function ProductCard({ product }: { product: Product }) {
         </div>
         <button
           onClick={() => addToCart(product)}
-          className="mt-2 w-full rounded-full bg-pink-500 py-3 text-sm font-semibold text-white shadow-sm transition hover:bg-pink-600"
+          className="mt-2 w-full rounded-full bg-[var(--color-primary)] py-3 text-sm font-semibold text-white shadow-sm transition hover:bg-[var(--color-accent)]"
         >
           Ajouter au panier
         </button>
