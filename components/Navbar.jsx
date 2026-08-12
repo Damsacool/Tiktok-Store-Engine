@@ -13,18 +13,18 @@ export default function Navbar() {
   return (
     <nav className="flex items-center justify-between px-6 py-4">
       <Link href="/" className="flex items-center gap-3 text-slate-900">
-        <div className="relative flex h-12 w-12 items-center justify-center overflow-hidden rounded-full border border-slate-200 bg-white shadow-sm">
+        <div className="relative flex h-12 w-12 items-center justify-center overflow-hidden rounded-full border border-slate-200 bg-[var(--color-primary)] shadow-sm">
           {business.logo ? (
             <Image src={business.logo} alt={business.name} fill className="object-contain" />
           ) : (
-            <span className="text-sm font-bold uppercase tracking-tight text-slate-900">
-              {initials || "LO"}
+            <span className="text-sm font-bold uppercase tracking-tight text-white">
+              {initials || "F"}
             </span>
           )}
         </div>
         <div>
-          <p className="text-lg font-bold tracking-tight">{business.name}</p>
-          <p className="text-xs text-slate-500">Sacs chics, confort et style</p>
+          <p className="text-lg font-bold tracking-tight text-slate-950">{business.name}</p>
+          <p className="text-xs text-slate-500">Sacs tendance, livraison rapide</p>
         </div>
       </Link>
       <a

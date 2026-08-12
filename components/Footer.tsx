@@ -19,7 +19,6 @@ export default function Footer() {
           </a>
         </p>
         {business.tiktok && <p>TikTok : {business.tiktok}</p>}
-        {business.instagram && <p>Instagram : {business.instagram}</p>}
         {business.email && <p>Email : {business.email}</p>}
       </div>
       <p className="mt-4 text-xs text-slate-500">

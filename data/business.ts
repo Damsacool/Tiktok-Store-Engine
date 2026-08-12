@@ -1,13 +1,14 @@
 import { Business } from "@/types";
 
 export const business: Business = {
-  name: "L'Ivoirienne Oure",
+  name: "Flapachaaaa",
   logo: "",
-  whatsapp: "2250712999914",
-  primaryColor: "#C9A227",
-  secondaryColor: "#141414",
-  heroTitle: "Ton sac élégant, livré partout en Côte d'Ivoire",
-  heroSubtitle: "Découvre la collection Oure et commande facilement via WhatsApp",
-  location: "Côte d'Ivoire",
-  tiktok: "@livoirienne.oure",
+  whatsapp: "+237698200332",
+  primaryColor: "#CB8A32",
+  secondaryColor: "#1E1B1A",
+  heroTitle: "Sacs élégants et modernes livrés au Cameroun",
+  heroSubtitle: "Commandez facilement via WhatsApp pour Douala et Yaoundé",
+  location: "Cameroun",
+  instagram: "@flapachaaaa",
+  tiktok: "@flapachaaaa",
 };
